@@ -8,7 +8,7 @@ I'm a **Quality Engineering Leader**. I build QA organizations and test automati
 <a href="https://gustavorivera.com.mx/en/about-me/"><img alt="Website" src="https://img.shields.io/badge/website-gustavorivera.com.mx-1f6feb?style=flat-square"></a>
 <a href="https://gustavorivera.com.mx/en/blog/"><img alt="Blog" src="https://img.shields.io/badge/blog-read-1f6feb?style=flat-square"></a>
 <a href="https://www.linkedin.com/in/gustavoriveray"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-gustavoriveray-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
-<a href="mailto:gustavoriveray@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-gustavoriveray%40gmail.com-d14836?style=flat-square&logo=gmail&logoColor=white"></a>
+<a href="mailto:gustavoriveray@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-gustavo%40gustavorivera.com.mx-d14836?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
